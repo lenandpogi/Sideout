@@ -1,0 +1,13 @@
+# Docs and guides (kept on this computer only)
+README.md
+GUIDE.html
+CLAUDE.md
+*.docx
+~$*
+
+# Photos people upload while using the site (the empty folder is kept)
+uploads/*
+!uploads/.gitkeep
+
+# Database scripts (kept on this computer only)
+database/
